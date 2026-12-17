@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-gem 'httparty', '~> 0.24'
+gem 'httparty', '~> 0.25'
 gem 'zeitwerk', '~> 2.8'
 
 gem 'orenns-rubocop-rails', require: false, group: [:development]
